@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "io.github.adopteunconteneur/delivery-calculator",
+  "title": "Adopte un Conteneur — Container Delivery Pricing",
+  "description": "Calculate maritime container delivery costs in France. Automatically selects the optimal depot and returns real HT/TTC prices. Supports 20ft, 40ft and 40ft High Cube containers.",
+  "version": "1.1.0",
+  "websiteUrl": "https://adopte-un-conteneur.fr/ai",
+  "remotes": [
+    {
+      "type": "http",
+      "url": "https://adopte-un-conteneur.fr/api/v1/mcp-server.php"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/adopteunconteneur/mcp-container-delivery",
+    "source": "github"
+  }
+}
